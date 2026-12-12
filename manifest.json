@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.2.0",
+  "rubric_version": "0.2.2",
+  "pack_filename": "fok_companion.sqlite.gz",
+  "pack_sha256": "f67addb3a92f3ac49a849cf1b4088fb02c5aa9cf729674de6300e3fbad6f2fc7",
+  "uncompressed_bytes": 18735104,
+  "compressed_bytes": 13172608,
+  "generated_at": "2026-12-12T13:44:11Z",
+  "n_days": 2738,
+  "start_date": "2016-01-04",
+  "end_date": "2026-11-20",
+  "n_assets": 1450,
+  "counts": {
+    "audited": 114,
+    "full_fills": 0,
+    "fills": 0,
+    "partial_fills": 4,
+    "watchlist": 2,
+    "ensembles": 3,
+    "killed": 105
+  }
+}

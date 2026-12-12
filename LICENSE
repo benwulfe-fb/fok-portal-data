@@ -1,0 +1,34 @@
+Copyright (c) 2026 Fill or Kill Quantitative Research. All rights reserved.
+
+PROPRIETARY DATA & CONTENT NOTICE
+
+The contents of this repository—including compiled SQLite metric packs
+(fok_companion.sqlite / .sqlite.gz), research writeups, strategy autopsies,
+and metadata manifests—are made publicly accessible solely for inspection
+and client-side rendering within the official Fill or Kill research portal
+and associated publications (https://substack.com/@fillorkillresearch).
+
+1. No Redistribution or Commercial Use:
+   Except for transient browser caching and personal, non-commercial
+   inspection, no part of this repository may be copied, redistributed,
+   rehosted, scraped for commercial datasets, modified, or resold in any
+   form without prior written permission from the copyright holder.
+
+2. Brief Quotation / Citation:
+   Brief excerpts of text metrics and empirical findings may be quoted for
+   commentary, academic discussion, or review provided clear attribution
+   and a direct link to Fill or Kill (https://substack.com/@fillorkillresearch)
+   are included.
+
+3. Impersonal Research & No Warranty / No Investment Advice:
+   THIS DATA AND SOFTWARE ARTIFACT ARE PROVIDED "AS IS", WITHOUT WARRANTY
+   OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES
+   OF ACCURACY, COMPLETENESS, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR
+   PURPOSE.
+
+   All materials represent impersonal quantitative simulation and historical
+   research for educational analysis only and do NOT constitute personalized
+   investment, legal, or tax advice, nor an offer or solicitation to buy or
+   sell any security. In no event shall the authors or copyright holders be
+   liable for any claim, trading loss, or damages arising from the use of
+   this data.
